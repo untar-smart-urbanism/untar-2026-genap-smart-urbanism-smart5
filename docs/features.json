@@ -1,0 +1,8 @@
+﻿[
+  {"id":"F1","priority":"Must","feature":"Direktori satu titik","acceptance":"AC-1","passes":false},
+  {"id":"F2","priority":"Must","feature":"Detail lokasi, status dan sumber","acceptance":"AC-2","passes":false},
+  {"id":"F3","priority":"Must","feature":"Form masukan simulasi tanpa kirim/simpan","acceptance":"AC-3","passes":false},
+  {"id":"F4","priority":"Should","feature":"Filter aktivitas dan empty state","acceptance":"AC-4","passes":false},
+  {"id":"F5","priority":"Should","feature":"Peta skematis dengan disclaimer","acceptance":"AC-5","passes":false}
+]
+
